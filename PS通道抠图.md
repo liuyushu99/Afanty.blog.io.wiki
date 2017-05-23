@@ -1,2 +1,1 @@
 PS有多种抠图方法，通道抠图可用于抠比较精细的头发、文字等。
-![](http://image.so.com/v?q=github&src=tab_www&correct=github&fromurl=http%3A%2F%2Fwww.lupaworld.com%2Farticle-223745-1.html&gsrc=1#q=github&src=tab_www&correct=github&fromurl=http%3A%2F%2Fwww.lupaworld.com%2Farticle-223745-1.html&gsrc=1&lightboxindex=4&id=e9d540b339fb319d9d4174074cd9cfa9&multiple=0&itemindex=0&dataindex=4)
